@@ -1,0 +1,223 @@
+/* Reset mínimo */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+@font-face {
+  font-family: 'Brittany';
+  src: url('BrittanySignature.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Helvetica';
+  src: url('Helvetica.ttf') format('truetype');
+}
+
+body {
+  background: #FAF7F0;
+  color: #92A49F;
+  padding: 2rem 1rem;
+}
+
+/* Panel general */
+
+.panel {
+    font-family: 'Helvetica', sans-serif;
+
+  max-width: 900px;
+  margin: 0 auto;
+  background: #F1ECE8;
+  border-radius: 24px;
+  padding: 2rem 2rem 2.5rem;
+  border: 1px solid #92A49F;
+}
+
+/* Header */
+
+.panel-header h1 {
+    font-family: 'Brittany', cursive;
+  text-align: center;
+  font-weight: 400;
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+/* Filtros */
+
+.panel-filtros {
+    font-family: 'Helvetica', sans-serif;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-bottom: 2rem;
+}
+
+.filtro {
+  border: 1px solid #92A49F;
+  background: transparent;
+  color: #92A49F;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  font-size: 0.65rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.filtro.activo {
+  background: #92A49F;
+  color: #F1ECE8;
+}
+
+/* Lista */
+
+.panel-lista {
+    font-family: 'Helvetica', sans-serif;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+/* Bloque confirmación */
+
+.confirmacion {
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid #F1ECE8;
+}
+
+/* Header de cada confirmación */
+
+.confirmacion-header {
+    font-family: 'Helvetica', sans-serif;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 0.6rem;
+}
+
+.estado {
+  font-size: 0.6rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: #787878;
+}
+
+.cantidad {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: lowercase;
+  color: #787878;
+}
+
+/* Lista de personas */
+
+.personas {
+  margin-top: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.persona {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.persona-nombre {
+  font-weight: 500;
+}
+
+.persona-dieta {
+  font-size: 0.75rem;
+  opacity: 0.8;
+  white-space: nowrap;
+}
+
+/* Mensaje */
+
+.mensaje {
+  margin-top: 0.7rem;
+  padding-top: 0.7rem;
+  border-top: 1px dashed #787878;
+  font-size: 0.8rem;
+}
+
+.mensaje strong {
+  display: block;
+  font-size: 0.6rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+  color: #92A49F;
+}
+
+/* =======================
+   FOOTER
+======================= */
+
+.footer {
+  background-color: #F1ECE8; /* beige */
+  padding: 2.5rem 1.5rem;
+}
+
+.footer-contenido {
+  max-width: 900px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.footer-logo {
+  width: 90px;
+}
+
+/* REDES */
+.footer-redes {
+  display: flex;
+  gap: 1.2rem;
+}
+
+.footer-icono img {
+  width: 28px;
+  opacity: 0.85;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.footer-icono:hover img {
+  transform: scale(1.12);
+  opacity: 1;
+}
+
+@media (max-width: 480px) {
+  .footer-contenido {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .footer-logo {
+    width: 75px;
+  }
+
+  .footer-redes {
+    gap: 1rem;
+  }
+
+  .footer-icono img {
+    width: 28px;
+  }
+}
+
+
